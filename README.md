@@ -1,16 +1,31 @@
 ## Hi there 👋
 
 <!--
-**aaravmanik-png/aaravmanik-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Aarav Manik! 👋
 
-Here are some ideas to get you started:
+### 🎓 About Me
+- CSE Student at Manipal University Jaipur.
+- Currently learning C++ and Data Structures & Algorithms.
+- Exploring software development and problem-solving.
+- Working towards becoming a better developer every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Currently Learning
+- C++
+- Data Structures & Algorithms
+- Git & GitHub
+- Programming Fundamentals
+
+### 🎯 2027 Goals
+- Strengthen my C++ fundamentals.
+- Solve DSA problems consistently.
+- Build practical software projects.
+- Contribute to open-source projects.
+- Prepare for software engineering placements.
+
+### 📫 Connect With Me
+- GitHub: [@aaravmanik-png](https://github.com/aaravmanik-png)
+
+---
+⭐ Thanks for visiting my profile!
+
+
